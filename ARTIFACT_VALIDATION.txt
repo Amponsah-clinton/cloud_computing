@@ -1,0 +1,1 @@
+ARTIFACT VALIDATION: PASS (8 figures x PNG/PDF/SVG; 9 tables)

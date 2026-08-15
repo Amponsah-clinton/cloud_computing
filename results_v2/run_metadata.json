@@ -1,0 +1,9 @@
+{
+  "instance_jobs": 12,
+  "ood_scenarios": 200,
+  "signal_source": "Ruparel v4.2 embedded CAISO/WattTime-calibrated 24h profiles",
+  "quantum_base": "Mastroianni et al. public Quantum-Edge constrained assignment/QAOA structure",
+  "proposed": "DWS-QAOA with scenario-CVaR scoring + QBCD + feasible-seed warm start",
+  "deterministic_tie_breaking": true,
+  "warning": "Generated numerical outputs are reproducibility/validation experiments; do not call them final paper findings until the full experiment protocol is run across prespecified seeds and real workload traces."
+}
